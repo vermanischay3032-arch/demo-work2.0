@@ -1,0 +1,13 @@
+create database hospital_work;
+use hospital_work;
+select * from hos;
+select hospital_name,city,Department from hos;
+select hospital_name from hos where city= "delhi";
+select hospital_name from hos where beds>100;
+select hospital_name from hos where fees <4000;
+select hospital_name from hos where rating > 4.5;
+select hospital_name from hos where department="Cardiology";
+select * from hos order by patients desc limit 5;
+select * from hos order by fees asc limit 1;
+select hospital_name, max(beds) from hos group by hospital_name limit 1;
+select hospital_name, min(fees) from hos group by hospital_name limit 1;
