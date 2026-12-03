@@ -1,0 +1,11 @@
+customer_id,customer_name,gender,age,city,state
+C101,"Rahul Sharma",Male,28,Delhi,Delhi
+C102,"Priya Singh",Female,25,Mumbai,Maharashtra
+C103,"Amit Kumar",Male,32,Lucknow,"Uttar Pradesh"
+C104,"Neha Gupta",Female,29,Jaipur,Rajasthan
+C105,"Vikas Yadav",Male,35,Meerut,"Uttar Pradesh"
+C106,"Anjali Verma",Female,27,Pune,Maharashtra
+C107,"Rohit Mehta",Male,31,Bangalore,Karnataka
+C108,"Sneha Patel",Female,24,Ahmedabad,Gujarat
+C109,"Arjun Rao",Male,30,Hyderabad,Telangana
+C110,"Pooja Sharma",Female,26,Chandigarh,Chandigarh

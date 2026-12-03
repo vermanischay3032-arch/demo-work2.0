@@ -1,0 +1,21 @@
+product_id,product_name,product_category,unit_price
+P101,"Wireless Mouse",Electronics,799.00
+P102,"Running Shoes",Footwear,2499.00
+P103,"Cotton Shirt",Fashion,899.00
+P104,"Mixer Grinder","Home Appliances",3499.00
+P105,"Smart Watch",Electronics,2999.00
+P106,Handbag,Fashion,1299.00
+P107,"Bluetooth Speaker",Electronics,1799.00
+P108,"Yoga Mat",Sports,799.00
+P109,"Office Chair",Furniture,5999.00
+P110,"Face Cream",Beauty,499.00
+P111,Keyboard,Electronics,1499.00
+P112,Jeans,Fashion,1599.00
+P113,"Laptop Bag",Accessories,1199.00
+P114,Bedsheet,"Home & Living",999.00
+P115,"Power Bank",Electronics,1299.00
+P116,Saree,Fashion,1899.00
+P117,Dumbbells,Sports,1999.00
+P118,Perfume,Beauty,2299.00
+P119,"Dining Table",Furniture,8999.00
+P120,Shampoo,Beauty,399.00
